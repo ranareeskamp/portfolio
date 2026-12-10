@@ -30,7 +30,7 @@ https://github.com/ranareeskamp/Ministry-of-Finance-Your-Bill-Your-Protection-Yo
 
 ### 5. Certiq
 
-Product case study showcasing product discovery, strategy, and development.
+Developed an AI-powered product intelligence portal designed to help the product team identify performance risks, investigate underlying causes, discover opportunities, and take data-driven action.
 
 https://github.com/ranareeskamp/certiq-ai
 
